@@ -184,7 +184,7 @@ export default function AuthScreen() {
                 </TouchableOpacity>
               </View>
 <Text style={styles.copyright}>
-  © 2026 Maitri (Honey). All Rights Reserved.
+  © 2026 Maitri. All Rights Reserved.
 </Text>
             </View>
           </ScrollView>
